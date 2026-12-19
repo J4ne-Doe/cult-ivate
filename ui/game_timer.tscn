@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bbae3drnjwjqi"]
 
-[ext_resource type="Script" uid="uid://ds2wrqwflmvu3" path="res://scripts/ui/game_timer.gd" id="1_icbrh"]
+[ext_resource type="Script" uid="uid://ds2wrqwflmvu3" path="res://ui/scripts/game_timer.gd" id="1_icbrh"]
 
 [node name="GameTimer" type="Control" unique_id=1215336876]
 layout_mode = 3

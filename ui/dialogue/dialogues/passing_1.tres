@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="DialogueChunk" format=3 uid="uid://2gy4dxlfcqw6"]
+
+[ext_resource type="Script" uid="uid://v4ebad6be7n7" path="res://ui/dialogue/dialogue_string.gd" id="1_182rd"]
+[ext_resource type="Script" uid="uid://ddqckkwoc2aih" path="res://ui/dialogue/dialogue_chunk.gd" id="2_xuy0e"]
+[ext_resource type="Texture2D" uid="uid://rf3ppnyhtm4v" path="res://textures/characters/profiles/oko_blind.png" id="2_yi8x4"]
+[ext_resource type="Texture2D" uid="uid://b7prf0mdh04sr" path="res://textures/characters/profiles/jane_full.png" id="3_qiv3k"]
+[ext_resource type="Texture2D" uid="uid://dvoncty44co0j" path="res://textures/characters/profiles/oko_full.png" id="4_qiv3k"]
+
+[sub_resource type="Resource" id="Resource_yi8x4"]
+script = ExtResource("1_182rd")
+line = "Wow, Jane... Impressive..."
+character = "Oko"
+portrait = ExtResource("2_yi8x4")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_qiv3k"]
+script = ExtResource("1_182rd")
+line = "Thanks for contributing to our faith in the [REDACTED]"
+character = "Oko"
+portrait = ExtResource("2_yi8x4")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_w05nr"]
+script = ExtResource("1_182rd")
+line = "Dude can you stop stuttering PLEASE"
+character = "Jane"
+portrait = ExtResource("3_qiv3k")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_fv5qo"]
+script = ExtResource("1_182rd")
+line = ":C"
+character = "Oko"
+portrait = ExtResource("2_yi8x4")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_62w1h"]
+script = ExtResource("1_182rd")
+line = "Im sorry okay"
+character = "Jane"
+portrait = ExtResource("3_qiv3k")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_nwpk6"]
+script = ExtResource("1_182rd")
+line = "So... can I leave now? I want to play the hit game the binding of Isaac I need to do my daily runs"
+character = "Jane"
+portrait = ExtResource("3_qiv3k")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_y2ijn"]
+script = ExtResource("1_182rd")
+line = "Nnnnope...!"
+character = "Oko"
+portrait = ExtResource("2_yi8x4")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_1uab4"]
+script = ExtResource("1_182rd")
+line = "Now... make 1000 dollars..."
+character = "Oko"
+portrait = ExtResource("2_yi8x4")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_y8gfe"]
+script = ExtResource("1_182rd")
+line = "And... come closer to me real quick..."
+character = "Oko"
+portrait = ExtResource("4_qiv3k")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_hmjs6"]
+script = ExtResource("1_182rd")
+line = "Wh- okay..... gulp"
+character = "Jane"
+portrait = ExtResource("3_qiv3k")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_ik2dk"]
+script = ExtResource("1_182rd")
+line = "AAAACH"
+character = "Jane"
+portrait = ExtResource("3_qiv3k")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_n01ia"]
+script = ExtResource("1_182rd")
+line = "WHAT WAS THAT FOR???!? My leg owwwwww :C"
+character = "Jane"
+portrait = ExtResource("3_qiv3k")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_yur6j"]
+script = ExtResource("1_182rd")
+line = "I wanted to... get... a piece of you.... to try.. before you die.."
+character = "Oko"
+portrait = ExtResource("4_qiv3k")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_31lao"]
+script = ExtResource("1_182rd")
+line = "Duuuude..."
+character = "Jane"
+portrait = ExtResource("3_qiv3k")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_ws6a5"]
+script = ExtResource("1_182rd")
+line = "Anyways... byeeeee...! Ill be back to check on you... Just be glad you are not fully dead..."
+character = "Oko"
+portrait = ExtResource("2_yi8x4")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_e2jfc"]
+script = ExtResource("1_182rd")
+line = "Ow ow ow yeah okay yeah ow owwww owie"
+character = "Jane"
+portrait = ExtResource("3_qiv3k")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_xt27e"]
+script = ExtResource("1_182rd")
+line = "Your speed is now decreased."
+character = "???"
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_0odxb"]
+script = ExtResource("1_182rd")
+line = "Secondary garden unlocked."
+character = "???"
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[resource]
+script = ExtResource("2_xuy0e")
+dialogue_lines = Array[ExtResource("1_182rd")]([SubResource("Resource_yi8x4"), SubResource("Resource_qiv3k"), SubResource("Resource_w05nr"), SubResource("Resource_fv5qo"), SubResource("Resource_62w1h"), SubResource("Resource_nwpk6"), SubResource("Resource_y2ijn"), SubResource("Resource_1uab4"), SubResource("Resource_y8gfe"), SubResource("Resource_hmjs6"), SubResource("Resource_ik2dk"), SubResource("Resource_n01ia"), SubResource("Resource_yur6j"), SubResource("Resource_31lao"), SubResource("Resource_ws6a5"), SubResource("Resource_e2jfc"), SubResource("Resource_xt27e"), SubResource("Resource_0odxb")])
+metadata/_custom_type_script = "uid://ddqckkwoc2aih"

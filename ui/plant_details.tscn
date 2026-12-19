@@ -1,12 +1,10 @@
 [gd_scene format=3 uid="uid://d05qfcrk1g0vd"]
 
 [ext_resource type="Texture2D" uid="uid://dea5p444ld287" path="res://textures/plants/icons/millet_icon.png" id="1_0r4cr"]
-[ext_resource type="Script" uid="uid://cikggkf84o2fw" path="res://scripts/ui/plant_details.gd" id="1_4me70"]
+[ext_resource type="Script" uid="uid://cikggkf84o2fw" path="res://ui/scripts/plant_details.gd" id="1_4me70"]
+[ext_resource type="Texture2D" uid="uid://b8tm7pimi4l3c" path="res://textures/ui/panel.png" id="2_xutn5"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yijgw"]
-bg_color = Color(0.12, 0.12, 0.12, 0.42745098)
-
-[node name="PlantDetails" type="Control" unique_id=852124098 node_paths=PackedStringArray("ui_name", "ui_desc", "ui_icon")]
+[node name="PlantDetails" type="Control" unique_id=852124098 node_paths=PackedStringArray("ui_name", "ui_desc", "ui_icon", "ui_current_rate", "ui_current_value")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -14,24 +12,33 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_4me70")
-ui_name = NodePath("Panel/MarginContainer/VBoxContainer/Name")
-ui_desc = NodePath("Panel/MarginContainer/VBoxContainer/Description")
-ui_icon = NodePath("Panel/MarginContainer/VBoxContainer/Texture")
+ui_name = NodePath("VBoxContainer/Panel/MarginContainer/VBoxContainer/Name")
+ui_desc = NodePath("VBoxContainer/Panel/MarginContainer/VBoxContainer/Description")
+ui_icon = NodePath("VBoxContainer/Panel/MarginContainer/VBoxContainer/Texture")
+ui_current_rate = NodePath("VBoxContainer/CurrentDetails/MarginContainer/VBoxContainer/CurrentRate")
+ui_current_value = NodePath("VBoxContainer/CurrentDetails/MarginContainer/VBoxContainer/CurrentValue")
 
-[node name="Panel" type="Panel" parent="." unique_id=229025921]
-custom_minimum_size = Vector2(128, 200)
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1000360637]
 layout_mode = 1
-anchors_preset = 1
-anchor_left = 1.0
+anchors_preset = 15
 anchor_right = 1.0
-offset_left = -128.0
-offset_bottom = 200.0
-grow_horizontal = 0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="NinePatchRect" parent="VBoxContainer" unique_id=343149580]
+custom_minimum_size = Vector2(128, 190)
+layout_mode = 2
 size_flags_horizontal = 8
 size_flags_vertical = 0
-theme_override_styles/panel = SubResource("StyleBoxFlat_yijgw")
+texture = ExtResource("2_xutn5")
+region_rect = Rect2(0, 0, 48, 48)
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
 
-[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=99999963]
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/Panel" unique_id=99999963]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -43,10 +50,10 @@ theme_override_constants/margin_top = 4
 theme_override_constants/margin_right = 4
 theme_override_constants/margin_bottom = 4
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer" unique_id=1102977805]
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Panel/MarginContainer" unique_id=1102977805]
 layout_mode = 2
 
-[node name="Texture" type="TextureRect" parent="Panel/MarginContainer/VBoxContainer" unique_id=993597669]
+[node name="Texture" type="TextureRect" parent="VBoxContainer/Panel/MarginContainer/VBoxContainer" unique_id=993597669]
 custom_minimum_size = Vector2(64, 64)
 custom_maximum_size = Vector2(64, 64)
 layout_mode = 2
@@ -54,12 +61,63 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 texture = ExtResource("1_0r4cr")
 
-[node name="Name" type="Label" parent="Panel/MarginContainer/VBoxContainer" unique_id=215854060]
+[node name="Name" type="Label" parent="VBoxContainer/Panel/MarginContainer/VBoxContainer" unique_id=215854060]
 layout_mode = 2
 text = "Plant Name"
 horizontal_alignment = 1
 
-[node name="Description" type="RichTextLabel" parent="Panel/MarginContainer/VBoxContainer" unique_id=825180919]
+[node name="Description" type="RichTextLabel" parent="VBoxContainer/Panel/MarginContainer/VBoxContainer" unique_id=825180919]
 layout_mode = 2
 size_flags_vertical = 3
 text = "I be mining blocks n shit cuz im in fuucking minecraft"
+horizontal_alignment = 1
+
+[node name="CurrentDetails" type="NinePatchRect" parent="VBoxContainer" unique_id=850526446]
+custom_minimum_size = Vector2(128, 30)
+custom_maximum_size = Vector2(128, 50)
+layout_mode = 2
+size_flags_horizontal = 8
+texture = ExtResource("2_xutn5")
+region_rect = Rect2(0, 0, 48, 48)
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/CurrentDetails" unique_id=1567509453]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -47.0
+offset_top = -14.0
+offset_right = 47.0
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/CurrentDetails/MarginContainer" unique_id=462635082]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="CurrentRate" type="Label" parent="VBoxContainer/CurrentDetails/MarginContainer/VBoxContainer" unique_id=14645505]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 8
+text = "AAAAAAAAAAAAAAAAA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CurrentValue" type="Label" parent="VBoxContainer/CurrentDetails/MarginContainer/VBoxContainer" unique_id=417943172]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 8
+text = "AAAAAAAAAAAA"
+horizontal_alignment = 1
+vertical_alignment = 1

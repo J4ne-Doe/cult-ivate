@@ -1,0 +1,47 @@
+[gd_resource type="Resource" script_class="DialogueChunk" format=3 uid="uid://uwo1fvgimxbm"]
+
+[ext_resource type="Script" uid="uid://v4ebad6be7n7" path="res://ui/dialogue/dialogue_string.gd" id="1_yvs4k"]
+[ext_resource type="Texture2D" uid="uid://dvoncty44co0j" path="res://textures/characters/profiles/oko_full.png" id="2_5l1ax"]
+[ext_resource type="Script" uid="uid://ddqckkwoc2aih" path="res://ui/dialogue/dialogue_chunk.gd" id="2_u1jyc"]
+[ext_resource type="Texture2D" uid="uid://rf3ppnyhtm4v" path="res://textures/characters/profiles/oko_blind.png" id="3_0b2x2"]
+[ext_resource type="Texture2D" uid="uid://b7prf0mdh04sr" path="res://textures/characters/profiles/jane_full.png" id="4_blvv0"]
+
+[sub_resource type="Resource" id="Resource_pg8li"]
+script = ExtResource("1_yvs4k")
+line = "Im baaaaaaackkk~"
+character = "Oko"
+portrait = ExtResource("2_5l1ax")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_5l1ax"]
+script = ExtResource("1_yvs4k")
+line = "How are your plants, Jane?"
+character = "Oko"
+portrait = ExtResource("3_0b2x2")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_0b2x2"]
+script = ExtResource("1_yvs4k")
+line = "Uhhhhh I mean yeah they are growing for sure..."
+character = "Jane"
+portrait = ExtResource("4_blvv0")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_blvv0"]
+script = ExtResource("1_yvs4k")
+line = "Anyways, lets see how much money you made..."
+character = "Oko"
+portrait = ExtResource("3_0b2x2")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_nkni1"]
+script = ExtResource("1_yvs4k")
+line = "Gulp"
+character = "Jane"
+portrait = ExtResource("4_blvv0")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[resource]
+script = ExtResource("2_u1jyc")
+dialogue_lines = Array[ExtResource("1_yvs4k")]([SubResource("Resource_pg8li"), SubResource("Resource_5l1ax"), SubResource("Resource_0b2x2"), SubResource("Resource_blvv0"), SubResource("Resource_nkni1")])
+metadata/_custom_type_script = "uid://ddqckkwoc2aih"

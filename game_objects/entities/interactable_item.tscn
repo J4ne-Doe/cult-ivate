@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://0ixfsy0q01ww"]
+
+[ext_resource type="Script" uid="uid://rq2tjdx02f5i" path="res://game_objects/scripts/interactable_item.gd" id="1_6ptr0"]
+[ext_resource type="Texture2D" uid="uid://tr4u1x45e166" path="res://textures/fertalizer.png" id="1_ff1tv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_getpj"]
+atlas = ExtResource("1_ff1tv")
+region = Rect2(0, 0, 47.165817, 48)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cbb8a"]
+radius = 12.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yijgw"]
+radius = 36.013885
+
+[node name="InteractableItem" type="StaticBody2D" unique_id=1875167142]
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_6ptr0")
+icon = SubResource("AtlasTexture_getpj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=474466874]
+hframes = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2022572033]
+position = Vector2(0, 6)
+shape = SubResource("CircleShape2D_cbb8a")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1507311683]
+collision_layer = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=502610846]
+position = Vector2(0, 6)
+shape = SubResource("CircleShape2D_yijgw")

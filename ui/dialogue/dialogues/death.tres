@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="DialogueChunk" format=3 uid="uid://dvshe5jrtmuug"]
+
+[ext_resource type="Script" uid="uid://v4ebad6be7n7" path="res://ui/dialogue/dialogue_string.gd" id="1_omh8y"]
+[ext_resource type="Script" uid="uid://ddqckkwoc2aih" path="res://ui/dialogue/dialogue_chunk.gd" id="2_g7q63"]
+[ext_resource type="Texture2D" uid="uid://rf3ppnyhtm4v" path="res://textures/characters/profiles/oko_blind.png" id="2_qtnvw"]
+[ext_resource type="Texture2D" uid="uid://b7prf0mdh04sr" path="res://textures/characters/profiles/jane_full.png" id="3_o5b3v"]
+[ext_resource type="Texture2D" uid="uid://dvoncty44co0j" path="res://textures/characters/profiles/oko_full.png" id="4_86eq1"]
+
+[sub_resource type="Resource" id="Resource_r27in"]
+script = ExtResource("1_omh8y")
+line = "Oh no... That dosen't look like enough money to me... heheh"
+character = "Oko"
+portrait = ExtResource("2_qtnvw")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_qtnvw"]
+script = ExtResource("1_omh8y")
+line = "Wait so does that mean I get eaten now"
+character = "Jane"
+portrait = ExtResource("3_o5b3v")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[sub_resource type="Resource" id="Resource_o5b3v"]
+script = ExtResource("1_omh8y")
+line = "Uhhh yeah basically...
+[press c to reset]"
+character = "Oko"
+portrait = ExtResource("4_86eq1")
+metadata/_custom_type_script = "uid://v4ebad6be7n7"
+
+[resource]
+script = ExtResource("2_g7q63")
+dialogue_lines = Array[ExtResource("1_omh8y")]([SubResource("Resource_r27in"), SubResource("Resource_qtnvw"), SubResource("Resource_o5b3v")])
+metadata/_custom_type_script = "uid://ddqckkwoc2aih"
